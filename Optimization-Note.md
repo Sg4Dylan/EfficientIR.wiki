@@ -1,4 +1,4 @@
-## 记录本在优化性能上的探索
+## 记录优化性能上的探索
 
 ### 2020-04-16
 尝试使用标称同等性能但推理速度显著提高（已知最大为原本的 5 倍）的 [RegNet](https://github.com/facebookresearch/pycls/blob/master/MODEL_ZOO.md)。  
